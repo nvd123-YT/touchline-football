@@ -5,11 +5,11 @@ Full-screen football scores site with live scores, tables, full match stats, clu
 ## Features
 
 - **Scores** for today, any date, top leagues or all competitions.
-- **252 competitions across 65 countries and regions**, with league logos in the sidebar.
-- **Full-season fixtures** for every league and cup, not a short date window.
+- **278 competitions across 66 countries and regions**, with real logos or flags in the sidebar and directory.
+- **Full-season fixtures** for every league and cup, loaded only when you open a competition, club fixtures tab, or match date.
 - **Tables** with combined and separate phase tables for Apertura/Clausura and split leagues.
 - **Tournament pages** with a knockout bracket: main-draw tree with future round placeholders, and compact earlier rounds.
-- **One club profile per club**: domestic league, cups and European competitions together with squad, stats, fixtures and season history.
+- **One club profile per club**: domestic league, cups and European competitions together with squad, stats, fixtures and season history. History covers every league and continental competition the club played in, not only its current league.
 - **League history** with past champions and runners-up.
 - **Player pages** with photos, career totals and season-by-season records.
 - **News** from 11 sources: BBC, The Guardian, Sky Sports, ESPN, CBS Sports, Yahoo Sports, The Independent, Football365, talkSPORT, FourFourTwo and Sporting News.

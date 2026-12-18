@@ -156,7 +156,7 @@ export function ScoresPage() {
   const dateParam = searchParams.get('date');
   const date =
     dateParam && /^\d{4}-\d{2}-\d{2}$/.test(dateParam) ? dateParam : todayDash;
-  const scope: 'top' | 'all' = searchParams.get('scope') === 'top' ? 'top' : 'all';
+  const scope: 'top' | 'all' = searchParams.get('scope') === 'all' ? 'all' : 'top';
 
   const [filter, setFilter] = useState<MatchFilter>('all');
   const [favOnly, setFavOnly] = useState(false);
@@ -173,7 +173,7 @@ export function ScoresPage() {
   const goTo = (nextDate: string, nextScope: 'top' | 'all' = scope) => {
     const next = new URLSearchParams(searchParams);
     next.set('date', nextDate);
-    if (nextScope === 'top') next.set('scope', 'top');
+    if (nextScope === 'all') next.set('scope', 'all');
     else next.delete('scope');
     setSearchParams(next, { replace: true });
   };
@@ -410,19 +410,19 @@ export function ScoresPage() {
               <div className="segmented" role="group" aria-label="League coverage">
                 <button
                   type="button"
-                  className={cls(scope === 'all' && 'active')}
-                  aria-pressed={scope === 'all'}
-                  onClick={() => goTo(date, 'all')}
-                >
-                  All {totalLeagues ?? ''} leagues
-                </button>
-                <button
-                  type="button"
                   className={cls(scope === 'top' && 'active')}
                   aria-pressed={scope === 'top'}
                   onClick={() => goTo(date, 'top')}
                 >
                   Top leagues
+                </button>
+                <button
+                  type="button"
+                  className={cls(scope === 'all' && 'active')}
+                  aria-pressed={scope === 'all'}
+                  onClick={() => goTo(date, 'all')}
+                >
+                  All {totalLeagues ?? ''} leagues
                 </button>
               </div>
               <button
@@ -451,7 +451,7 @@ export function ScoresPage() {
             <ScoresSkeleton
               label={
                 scope === 'all'
-                  ? 'Loading matches from all competitions…'
+                  ? `Loading matches from all ${totalLeagues ?? ''} competitions…`
                   : 'Loading matches from the top leagues…'
               }
             />

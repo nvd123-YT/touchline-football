@@ -280,6 +280,7 @@ export interface TeamHistoryEntry {
   season: number;
   seasonLabel: string;
   competition: string;
+  leagueSlug?: string;
   rank: number;
   played: number;
   wins: number;
@@ -338,6 +339,26 @@ export interface TeamBundle {
   derived: DerivedTeamRecord;
   competitions?: TeamCompetition[];
   history?: TeamHistoryEntry[];
+  updatedAt: string;
+}
+
+export interface TeamFixturesResponse {
+  primaryLeagueSlug: string;
+  requestedLeagueSlug: string;
+  competitions: {
+    league: League;
+    season: number;
+    seasonLabel: string;
+    schedule: Match[];
+    upcoming: Match[];
+    nextMatch: Match | null;
+  }[];
+  updatedAt: string;
+}
+
+export interface TeamHistoryResponse {
+  league: League;
+  history: TeamHistoryEntry[];
   updatedAt: string;
 }
 

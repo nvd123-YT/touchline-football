@@ -9,7 +9,12 @@ import {
   Trophy,
   Users,
 } from 'lucide-react';
-import type { RosterPlayer, TeamBundle } from '../types';
+import type {
+  RosterPlayer,
+  TeamBundle,
+  TeamFixturesResponse,
+  TeamHistoryResponse,
+} from '../types';
 import { useApi } from '../lib/api';
 import { useFavorites } from '../lib/favorites';
 import {
@@ -77,6 +82,12 @@ export function TeamPage() {
 
   const state = useApi<TeamBundle>(
     slug && teamId ? `/team/${slug}/${teamId}` : null,
+  );
+  const fixturesState = useApi<TeamFixturesResponse>(
+    slug && teamId && tab === 'fixtures' ? `/team/${slug}/${teamId}/fixtures` : null,
+  );
+  const historyState = useApi<TeamHistoryResponse>(
+    slug && teamId && tab === 'history' ? `/team/${slug}/${teamId}/history` : null,
   );
   const data = state.data;
   const [compIndex, setCompIndex] = useState(0);
@@ -158,7 +169,22 @@ export function TeamPage() {
 
   const { team, league, roster, derived, stats } = data;
   const competitions = data.competitions || [];
-  const history = data.history || [];
+  const fullFixturesBySlug = new Map(
+    (fixturesState.data?.competitions || []).map((comp) => [comp.league.slug, comp]),
+  );
+  const fixtureCompetitions = competitions.map((comp) => {
+    const full = fullFixturesBySlug.get(comp.league.slug);
+    if (!full) return comp;
+    return {
+      ...comp,
+      season: full.season,
+      seasonLabel: full.seasonLabel,
+      schedule: full.schedule,
+      upcoming: full.upcoming,
+      nextMatch: full.nextMatch,
+    };
+  });
+  const history = historyState.data?.history || [];
   const activeComp =
     competitions.length > 0
       ? competitions[Math.min(compIndex, competitions.length - 1)]
@@ -226,7 +252,7 @@ export function TeamPage() {
 
   const recentMatches = derived.recent.map((item) => item.match);
   const emptySeason = totals.played === 0 && roster.length === 0 && !data.nextMatch;
-  const totalCompetitionMatches = competitions.reduce((sum, comp) => sum + comp.schedule.length, 0);
+
 
   return (
     <div className="page team-page">
@@ -366,7 +392,7 @@ export function TeamPage() {
                     Competitions
                   </h2>
                   <span className="section-note">
-                    {competitions.length} competitions · {totalCompetitionMatches} matches this season
+                    {competitions.length} competitions this season
                   </span>
                 </div>
                 <div className="competition-grid">
@@ -725,8 +751,12 @@ export function TeamPage() {
 
       {tab === 'fixtures' && (
         <div className="stack">
-          {competitions.length > 0 ? (
-            competitions.map((comp) => {
+          {fixturesState.loading && !fixturesState.data ? (
+            <LoadingState label="Loading full season fixtures for this club…" />
+          ) : fixturesState.error && !fixturesState.data ? (
+            <ErrorState message={fixturesState.error.message} onRetry={fixturesState.reload} />
+          ) : fixtureCompetitions.length > 0 ? (
+            fixtureCompetitions.map((comp) => {
               const results = comp.schedule.filter((match) => match.status.state === 'post');
               return (
                 <section key={comp.league.slug} className="team-fixture-section">
@@ -805,13 +835,17 @@ export function TeamPage() {
 
       {tab === 'history' && (
         <div className="stack">
-          {history.length ? (
+          {historyState.loading && !historyState.data ? (
+            <LoadingState label="Loading season history across every competition…" />
+          ) : historyState.error && !historyState.data ? (
+            <ErrorState message={historyState.error.message} onRetry={historyState.reload} />
+          ) : history.length ? (
             <section className="panel">
               <div className="panel-head">
                 <div>
                   <h2 className="panel-title">League history</h2>
                   <p className="panel-sub">
-                    Season-by-season finishes in {league.name}
+                    Season-by-season league finishes across every competition
                   </p>
                 </div>
               </div>
@@ -834,7 +868,7 @@ export function TeamPage() {
                   </thead>
                   <tbody>
                     {history.map((item) => (
-                      <tr key={item.season}>
+                      <tr key={`${item.season}-${item.leagueSlug || item.competition}`}>
                         <th scope="row" data-label="Season">{item.seasonLabel}</th>
                         <td data-label="Competition">
                           {item.groupName ? `${item.competition} · ${item.groupName}` : item.competition}
@@ -859,15 +893,16 @@ export function TeamPage() {
                 </table>
               </div>
               <p className="table-note">
-                Past finishes come from final league tables in ESPN's football database. Use the
-                competitions on the Overview tab for cup and European runs this season.
+                Past finishes come from final league tables in ESPN's football database across every
+                league and continental competition the club played in. Use the Overview tab for cup
+                runs this season.
               </p>
             </section>
           ) : (
             <EmptyState
               icon={<Trophy size={22} />}
               title="No past season records"
-              text="ESPN does not publish past final tables for this club and competition."
+              text="ESPN does not publish past final tables for this club in its leagues."
             />
           )}
         </div>

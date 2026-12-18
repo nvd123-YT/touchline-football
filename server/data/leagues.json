@@ -26,6 +26,19 @@
   "seasonName": "2024 African Nations Championship"
  },
  {
+  "slug": "caf.championship_qual",
+  "name": "African Nations Championship Qualifying",
+  "shortName": "African Nations Championship",
+  "abbreviation": "African Nations Championship",
+  "isTournament": true,
+  "country": "Africa",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png",
+  "season": 2024,
+  "seasonName": "2024 African Nations Championship Qualifying"
+ },
+ {
   "slug": "caf.nations_qual",
   "name": "African Nations Cup Qualifying",
   "shortName": "AFCON Qualifying",
@@ -34,7 +47,7 @@
   "country": "Africa",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png",
   "season": 2026,
   "seasonName": "2027 Africa Cup of Nations Qualifying"
  },
@@ -60,7 +73,7 @@
   "country": "Africa",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2391.png",
   "season": 2026,
   "seasonName": "2026-27 CAF Confederation Cup"
  },
@@ -78,6 +91,19 @@
   "seasonName": "2025 COSAFA Cup"
  },
  {
+  "slug": "wafu.nations",
+  "name": "WAFU Cup of Nations",
+  "shortName": "WAFU Cup of Nations",
+  "abbreviation": "WAFU Cup of Nations",
+  "isTournament": true,
+  "country": "Africa",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19427.png",
+  "season": 2019,
+  "seasonName": "2019 WAFU Cup of Nations"
+ },
+ {
   "slug": "caf.w.nations",
   "name": "Women's Africa Cup of Nations",
   "shortName": "Women's Africa Cup of Nations",
@@ -89,6 +115,32 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/76.png",
   "season": 2026,
   "seasonName": "2026 Women's Africa Cup of Nations"
+ },
+ {
+  "slug": "arg.copa_lpf",
+  "name": "Argentine Copa de la Liga Profesional",
+  "shortName": "Argentine Copa de la Liga Pr",
+  "abbreviation": "Argentine Copa de la Liga Pr",
+  "isTournament": true,
+  "country": "Argentina",
+  "countryAbbr": "ARG",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20243.png",
+  "season": 2024,
+  "seasonName": "2024 Argentine Copa de la Liga Profesional"
+ },
+ {
+  "slug": "arg.4",
+  "name": "Argentine Primera C",
+  "shortName": "Argentine Primera C",
+  "abbreviation": "Argentine Primera C",
+  "isTournament": false,
+  "country": "Argentina",
+  "countryAbbr": "ARG",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2301.png",
+  "season": 2026,
+  "seasonName": "2026 Primera División C de Argentina"
  },
  {
   "slug": "arg.1",
@@ -294,7 +346,7 @@
   "country": "Asia",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2243.png",
   "season": 2026,
   "seasonName": "2026 SAFF Championship"
  },
@@ -336,6 +388,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/5.png",
   "season": 2026,
   "seasonName": "2026-27 Austrian Bundesliga"
+ },
+ {
+  "slug": "aut.2",
+  "name": "Austrian Division I",
+  "shortName": "AUT.2",
+  "abbreviation": "AUT.2",
+  "isTournament": false,
+  "country": "Austria",
+  "countryAbbr": "AUT",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/5.png",
+  "season": null,
+  "seasonName": ""
  },
  {
   "slug": "bel.1",
@@ -416,6 +481,19 @@
   "seasonName": "2026 Brasileiro Serie B"
  },
  {
+  "slug": "bra.brasileiro_u20",
+  "name": "Brazilian Campeonato U20",
+  "shortName": "Brazilian Campeonato U20",
+  "abbreviation": "Brazilian Campeonato U20",
+  "isTournament": false,
+  "country": "Brazil",
+  "countryAbbr": "BRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "season": 2026,
+  "seasonName": "2026 Brazilian Campeonato U20"
+ },
+ {
   "slug": "bra.1",
   "name": "Brazilian Futebol",
   "shortName": "Brazil Serie A",
@@ -427,6 +505,45 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png",
   "season": 2026,
   "seasonName": "2026 Futebol Brasileiro"
+ },
+ {
+  "slug": "bra.saopaulo_youth_cup",
+  "name": "Brazilian Sao Paulo Youth Cup",
+  "shortName": "Brazilian Sao Paulo Youth Cu",
+  "abbreviation": "Brazilian Sao Paulo Youth Cu",
+  "isTournament": true,
+  "country": "Brazil",
+  "countryAbbr": "BRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "season": 2026,
+  "seasonName": "2026 Brazilian Sao Paulo Youth Cup"
+ },
+ {
+  "slug": "bra.3",
+  "name": "Brazilian Serie C",
+  "shortName": "Brasileiro C",
+  "abbreviation": "Brazil Serie C",
+  "isTournament": false,
+  "country": "Brazil",
+  "countryAbbr": "BRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "season": 2026,
+  "seasonName": "2026 Brasileiro C"
+ },
+ {
+  "slug": "bra.4",
+  "name": "Brazilian Serie D",
+  "shortName": "Brazilian Serie D",
+  "abbreviation": "BRASILEIROD",
+  "isTournament": false,
+  "country": "Brazil",
+  "countryAbbr": "BRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "season": 2026,
+  "seasonName": "2026 Brazilian Serie D"
  },
  {
   "slug": "bra.camp.carioca",
@@ -492,6 +609,45 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/528.png",
   "season": 2026,
   "seasonName": "2026 Copa do Brasil"
+ },
+ {
+  "slug": "bra.copa_do_brazil_u17",
+  "name": "Copa do Brasil U17",
+  "shortName": "Copa do Brasil U17",
+  "abbreviation": "Copa do Brasil U17",
+  "isTournament": true,
+  "country": "Brazil",
+  "countryAbbr": "BRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/528.png",
+  "season": 2026,
+  "seasonName": "2026 Copa do Brasil U17"
+ },
+ {
+  "slug": "bra.copa_do_brazil_u20",
+  "name": "Copa do Brasil U20",
+  "shortName": "Copa do Brasil U20",
+  "abbreviation": "Copa do Brasil U20",
+  "isTournament": true,
+  "country": "Brazil",
+  "countryAbbr": "BRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/528.png",
+  "season": 2025,
+  "seasonName": "2025 Copa do Brasil U20"
+ },
+ {
+  "slug": "bra.copa_do_nordeste",
+  "name": "Copa do Nordeste",
+  "shortName": "Copa do Nordeste",
+  "abbreviation": "Copa do Nordeste",
+  "isTournament": true,
+  "country": "Brazil",
+  "countryAbbr": "BRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+  "season": 2026,
+  "seasonName": "2026 Copa do Nordeste"
  },
  {
   "slug": "bra.supercopa_do_brazil",
@@ -585,6 +741,19 @@
   "seasonName": "2026 Liga BetPlay"
  },
  {
+  "slug": "col.2",
+  "name": "Colombian Primera B",
+  "shortName": "Colombian Primera B",
+  "abbreviation": "Colombian Primera B",
+  "isTournament": false,
+  "country": "Colombia",
+  "countryAbbr": "COL",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2295.png",
+  "season": 2026,
+  "seasonName": "2026 Colombia Segunda División"
+ },
+ {
   "slug": "col.superliga",
   "name": "Colombian Superliga",
   "shortName": "Colombian Superliga",
@@ -624,6 +793,45 @@
   "seasonName": "2026-27 Primera División de Costa Rica"
  },
  {
+  "slug": "cyp.1",
+  "name": "Cypriot First Division",
+  "shortName": "Cypriot First Division",
+  "abbreviation": "Cypriot First Division",
+  "isTournament": false,
+  "country": "Cyprus",
+  "countryAbbr": "CYP",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
+  "season": 2025,
+  "seasonName": "2025-26 Cypriot First Division"
+ },
+ {
+  "slug": "cze.1",
+  "name": "Czech First League",
+  "shortName": "CMFS",
+  "abbreviation": "CMFS",
+  "isTournament": false,
+  "country": "Czechia",
+  "countryAbbr": "CZE",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
+  "season": null,
+  "seasonName": ""
+ },
+ {
+  "slug": "den.2",
+  "name": "Danish 1. Division",
+  "shortName": "1. Division",
+  "abbreviation": "1. Division",
+  "isTournament": false,
+  "country": "Denmark",
+  "countryAbbr": "DEN",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
+  "season": null,
+  "seasonName": ""
+ },
+ {
   "slug": "den.1",
   "name": "Danish SAS-Ligaen",
   "shortName": "Danish Superliga",
@@ -648,6 +856,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1944.png",
   "season": 2026,
   "seasonName": "2026 LigaPro Ecuador"
+ },
+ {
+  "slug": "ecu.supercopa",
+  "name": "Ecuadorian Supercopa",
+  "shortName": "Ecuadorian Supercopa",
+  "abbreviation": "Ecuadorian Supercopa",
+  "isTournament": true,
+  "country": "Ecuador",
+  "countryAbbr": "ECU",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+  "season": 2025,
+  "seasonName": "2025 Ecuadorian Supercopa"
  },
  {
   "slug": "slv.1",
@@ -804,6 +1025,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
   "season": 2026,
   "seasonName": "2026-27 English Premier League"
+ },
+ {
+  "slug": "eng.asia_trophy",
+  "name": "Premier League Asia Trophy",
+  "shortName": "Premier League Asia Trophy",
+  "abbreviation": "Premier League Asia Trophy",
+  "isTournament": true,
+  "country": "England",
+  "countryAbbr": "ENG",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+  "season": 2019,
+  "seasonName": "2019 Premier League Asia Trophy"
  },
  {
   "slug": "eng.w.fa",
@@ -1079,6 +1313,58 @@
   "seasonName": "2027 UEFA Women's Nations League"
  },
  {
+  "slug": "fin.1",
+  "name": "Finnish Veikkausliiga",
+  "shortName": "Finnish Veikkausliga",
+  "abbreviation": "Finnish Veikkausliga",
+  "isTournament": false,
+  "country": "Finland",
+  "countryAbbr": "FIN",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+  "season": null,
+  "seasonName": ""
+ },
+ {
+  "slug": "fra.w.1",
+  "name": "Division 1 Féminine",
+  "shortName": "Première Ligue",
+  "abbreviation": "Première Ligue",
+  "isTournament": false,
+  "country": "France",
+  "countryAbbr": "FRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+  "season": 2026,
+  "seasonName": "2026-27 French Première Ligue"
+ },
+ {
+  "slug": "fra.coupe_de_france",
+  "name": "French Coupe de France",
+  "shortName": "Coupe de France",
+  "abbreviation": "Coupe de France",
+  "isTournament": true,
+  "country": "France",
+  "countryAbbr": "FRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
+  "season": 2026,
+  "seasonName": "2026-27 Coupe de France"
+ },
+ {
+  "slug": "fra.coupe_de_la_ligue",
+  "name": "French Coupe de la Ligue",
+  "shortName": "French Coupe de la Ligue",
+  "abbreviation": "French Coupe de la Ligue",
+  "isTournament": false,
+  "country": "France",
+  "countryAbbr": "FRA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+  "season": 2019,
+  "seasonName": "2019 French Coupe de la Ligue"
+ },
+ {
   "slug": "fra.1",
   "name": "French Ligue 1",
   "shortName": "Ligue 1",
@@ -1152,7 +1438,7 @@
   "country": "Friendlies",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "/badges/friendly.svg",
   "season": 2026,
   "seasonName": "2026 Emirates Cup"
  },
@@ -1235,6 +1521,19 @@
   "seasonName": "2026 German SuperCup"
  },
  {
+  "slug": "gha.1",
+  "name": "Ghanaian Premier League",
+  "shortName": "Ghanaian Premier League",
+  "abbreviation": "Ghanaian Premier League",
+  "isTournament": false,
+  "country": "Ghana",
+  "countryAbbr": "GHA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
+  "season": 2025,
+  "seasonName": "2025-26 Ghanaian Premier League"
+ },
+ {
   "slug": "gre.1",
   "name": "Greek Super League",
   "shortName": "Greek Super League",
@@ -1261,6 +1560,45 @@
   "seasonName": "2026-27 Liga Nacional de Guatemala"
  },
  {
+  "slug": "ind.2",
+  "name": "Indian Football League",
+  "shortName": "Indian Football League",
+  "abbreviation": "Indian Football League",
+  "isTournament": false,
+  "country": "India",
+  "countryAbbr": "IND",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ind.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ind.png",
+  "season": 2026,
+  "seasonName": "2026-27 Indian Football League"
+ },
+ {
+  "slug": "ind.1",
+  "name": "Indian Super League",
+  "shortName": "Indian Super League",
+  "abbreviation": "Indian Super League",
+  "isTournament": false,
+  "country": "India",
+  "countryAbbr": "IND",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ind.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png",
+  "season": 2026,
+  "seasonName": "2026-27 Indian Super League"
+ },
+ {
+  "slug": "idn.1",
+  "name": "Indonesian Super League",
+  "shortName": "Indonesian Super League",
+  "abbreviation": "Indonesian Super League",
+  "isTournament": false,
+  "country": "Indonesia",
+  "countryAbbr": "IDN",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/idn.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2336.png",
+  "season": 2025,
+  "seasonName": "2025-26 Indonesian Super League"
+ },
+ {
   "slug": "aff.championship",
   "name": "AFF Cup",
   "shortName": "ASEAN Champ",
@@ -1282,7 +1620,7 @@
   "country": "International",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2298.png",
   "season": 2026,
   "seasonName": "2026 Campeones Cup"
  },
@@ -1313,149 +1651,6 @@
   "seasonName": "2026 Chinese Super League"
  },
  {
-  "slug": "fra.w.1",
-  "name": "Division 1 Féminine",
-  "shortName": "Première Ligue",
-  "abbreviation": "Première Ligue",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
-  "season": 2026,
-  "seasonName": "2026-27 French Première Ligue"
- },
- {
-  "slug": "ned.2",
-  "name": "Dutch Eerste Divisie",
-  "shortName": "Keuken Kampioen Divisie",
-  "abbreviation": "Keuken Kampioen Divisie",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/105.png",
-  "season": 2026,
-  "seasonName": "2026-27 Keuken Kampioen Divisie"
- },
- {
-  "slug": "ned.1",
-  "name": "Dutch Eredivisie",
-  "shortName": "Eredivisie",
-  "abbreviation": "Eredivisie",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
-  "season": 2026,
-  "seasonName": "2026-27 Dutch Eredivisie"
- },
- {
-  "slug": "ned.supercup",
-  "name": "Dutch Johan Cruyff Shield",
-  "shortName": "Johan Cruyff Shield",
-  "abbreviation": "Johan Cruyff Shield",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "/badges/competition.svg",
-  "season": 2026,
-  "seasonName": "2026 Dutch Super Cup"
- },
- {
-  "slug": "ned.playoff.relegation",
-  "name": "Eredivisie Pro/Rel",
-  "shortName": "Eredivisie Pro/Rel",
-  "abbreviation": "Eredivisie Pro/Rel",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "/badges/competition.svg",
-  "season": 2025,
-  "seasonName": "2025-26 Dutch Eredivisie Promotion/Relegation Playoffs"
- },
- {
-  "slug": "fra.coupe_de_france",
-  "name": "French Coupe de France",
-  "shortName": "Coupe de France",
-  "abbreviation": "Coupe de France",
-  "isTournament": true,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/182.png",
-  "season": 2026,
-  "seasonName": "2026-27 Coupe de France"
- },
- {
-  "slug": "ind.2",
-  "name": "Indian Football League",
-  "shortName": "Indian Football League",
-  "abbreviation": "Indian Football League",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "/badges/competition.svg",
-  "season": 2026,
-  "seasonName": "2026-27 Indian Football League"
- },
- {
-  "slug": "ind.1",
-  "name": "Indian Super League",
-  "shortName": "Indian Super League",
-  "abbreviation": "Indian Super League",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png",
-  "season": 2026,
-  "seasonName": "2026-27 Indian Super League"
- },
- {
-  "slug": "mex.w.1",
-  "name": "Liga MX Femenil",
-  "shortName": "Liga MX Femenil",
-  "abbreviation": "Liga MX Femenil",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png",
-  "season": 2026,
-  "seasonName": "2026-27 Mexican Liga BBVA MX Femenil"
- },
- {
-  "slug": "mex.campeon",
-  "name": "Mexican Campeon de Campeones",
-  "shortName": "Campeon de Campeones",
-  "abbreviation": "Campeon de Campeones",
-  "isTournament": true,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "/badges/competition.svg",
-  "season": 2026,
-  "seasonName": "2026 Campeón de Campeones MX"
- },
- {
-  "slug": "mex.1",
-  "name": "Mexican Liga MX",
-  "shortName": "Liga MX",
-  "abbreviation": "Liga MX",
-  "isTournament": false,
-  "country": "International",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png",
-  "season": 2026,
-  "seasonName": "2026-27 Liga BBVA MX"
- },
- {
   "slug": "hon.1",
   "name": "Primera División de Honduras",
   "shortName": "Honduran Liga Nacional",
@@ -1467,6 +1662,45 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2247.png",
   "season": 2026,
   "seasonName": "2026-27 Honduran Liga Nacional"
+ },
+ {
+  "slug": "euroamericana.supercopa",
+  "name": "SuperCopa Euroamericana",
+  "shortName": "SuperCopa Euroamericana",
+  "abbreviation": "SuperCopa Euroamericana",
+  "isTournament": true,
+  "country": "International",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/58.png",
+  "season": 2016,
+  "seasonName": "2016 SuperCopa Euroamericana"
+ },
+ {
+  "slug": "irl.1",
+  "name": "Irish Premier Division",
+  "shortName": "Irish Premier Division",
+  "abbreviation": "Irish Premier Division",
+  "isTournament": false,
+  "country": "Ireland",
+  "countryAbbr": "IRL",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/116.png",
+  "season": 2026,
+  "seasonName": "2026 League of Ireland Premier Division"
+ },
+ {
+  "slug": "isr.1",
+  "name": "Israeli Premier League",
+  "shortName": "Israeli Premier League",
+  "abbreviation": "Israeli Premier League",
+  "isTournament": false,
+  "country": "Israel",
+  "countryAbbr": "ISR",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
+  "season": 2024,
+  "seasonName": "2024-25 Israeli Premier League"
  },
  {
   "slug": "ita.coppa_italia",
@@ -1508,6 +1742,19 @@
   "seasonName": "2026-27 Italian Serie B"
  },
  {
+  "slug": "ita.3",
+  "name": "Italian Serie C1-A",
+  "shortName": "ITA.3",
+  "abbreviation": "ITA.3",
+  "isTournament": false,
+  "country": "Italy",
+  "countryAbbr": "ITA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png",
+  "season": null,
+  "seasonName": ""
+ },
+ {
   "slug": "ita.super_cup",
   "name": "Italian Supercoppa",
   "shortName": "Italian Supercoppa",
@@ -1547,6 +1794,58 @@
   "seasonName": "2025 J.League World Challenge"
  },
  {
+  "slug": "ken.1",
+  "name": "Kenyan Premier League",
+  "shortName": "Kenyan Premier League",
+  "abbreviation": "Kenyan Premier League",
+  "isTournament": false,
+  "country": "Kenya",
+  "countryAbbr": "KEN",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ken.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ken.png",
+  "season": 2025,
+  "seasonName": "2025-26 Kenyan Premier League"
+ },
+ {
+  "slug": "mys.1",
+  "name": "Malaysian Super League",
+  "shortName": "Malaysian Super League",
+  "abbreviation": "Malaysian Super League",
+  "isTournament": false,
+  "country": "Malaysia",
+  "countryAbbr": "MAS",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mas.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2340.png",
+  "season": 2025,
+  "seasonName": "2025-26 Malaysian Super League"
+ },
+ {
+  "slug": "mlt.1",
+  "name": "Maltese Premier League",
+  "shortName": "Maltese Premier League",
+  "abbreviation": "Maltese Premier League",
+  "isTournament": false,
+  "country": "Malta",
+  "countryAbbr": "MLT",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
+  "season": 2024,
+  "seasonName": "2024-25 Maltese Premier League"
+ },
+ {
+  "slug": "mex.w.1",
+  "name": "Liga MX Femenil",
+  "shortName": "Liga MX Femenil",
+  "abbreviation": "Liga MX Femenil",
+  "isTournament": false,
+  "country": "Mexico",
+  "countryAbbr": "MEX",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png",
+  "season": 2026,
+  "seasonName": "2026-27 Mexican Liga BBVA MX Femenil"
+ },
+ {
   "slug": "mex.2",
   "name": "Mexican Ascenso MX",
   "shortName": "Liga de Expansión MX",
@@ -1558,6 +1857,58 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2306.png",
   "season": 2026,
   "seasonName": "2026-27 Mexican Liga de Expansión MX"
+ },
+ {
+  "slug": "mex.campeon",
+  "name": "Mexican Campeon de Campeones",
+  "shortName": "Campeon de Campeones",
+  "abbreviation": "Campeon de Campeones",
+  "isTournament": true,
+  "country": "Mexico",
+  "countryAbbr": "MEX",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+  "season": 2026,
+  "seasonName": "2026 Campeón de Campeones MX"
+ },
+ {
+  "slug": "mex.copa_mx",
+  "name": "Mexican Copa MX",
+  "shortName": "Mexican Copa MX",
+  "abbreviation": "Mexican Copa MX",
+  "isTournament": true,
+  "country": "Mexico",
+  "countryAbbr": "MEX",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+  "season": 2019,
+  "seasonName": "2019 Mexican Copa MX"
+ },
+ {
+  "slug": "mex.1",
+  "name": "Mexican Liga MX",
+  "shortName": "Liga MX",
+  "abbreviation": "Liga MX",
+  "isTournament": false,
+  "country": "Mexico",
+  "countryAbbr": "MEX",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png",
+  "season": 2026,
+  "seasonName": "2026-27 Liga BBVA MX"
+ },
+ {
+  "slug": "mex.supercopa",
+  "name": "Mexican Supercopa MX",
+  "shortName": "Mexican Supercopa MX",
+  "abbreviation": "Mexican Supercopa MX",
+  "isTournament": true,
+  "country": "Mexico",
+  "countryAbbr": "MEX",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png",
+  "season": 2019,
+  "seasonName": "2019 Mexican Supercopa MX"
  },
  {
   "slug": "ned.cup",
@@ -1573,6 +1924,45 @@
   "seasonName": "2026-27 Dutch KNVB Beker"
  },
  {
+  "slug": "ned.2",
+  "name": "Dutch Eerste Divisie",
+  "shortName": "Keuken Kampioen Divisie",
+  "abbreviation": "Keuken Kampioen Divisie",
+  "isTournament": false,
+  "country": "Netherlands",
+  "countryAbbr": "NED",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/105.png",
+  "season": 2026,
+  "seasonName": "2026-27 Keuken Kampioen Divisie"
+ },
+ {
+  "slug": "ned.1",
+  "name": "Dutch Eredivisie",
+  "shortName": "Eredivisie",
+  "abbreviation": "Eredivisie",
+  "isTournament": false,
+  "country": "Netherlands",
+  "countryAbbr": "NED",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11.png",
+  "season": 2026,
+  "seasonName": "2026-27 Dutch Eredivisie"
+ },
+ {
+  "slug": "ned.supercup",
+  "name": "Dutch Johan Cruyff Shield",
+  "shortName": "Johan Cruyff Shield",
+  "abbreviation": "Johan Cruyff Shield",
+  "isTournament": false,
+  "country": "Netherlands",
+  "countryAbbr": "NED",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "season": 2026,
+  "seasonName": "2026 Dutch Super Cup"
+ },
+ {
   "slug": "ned.w.knvb_cup",
   "name": "Dutch KNVB Beker Vrouwen",
   "shortName": "Dutch Vrouwen KNVB Beker",
@@ -1584,6 +1974,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2196.png",
   "season": 2026,
   "seasonName": "2026-27 KNVB Beker Vrouwen"
+ },
+ {
+  "slug": "ned.3",
+  "name": "Dutch Tweede Divisie",
+  "shortName": "Dutch Tweede Divisie",
+  "abbreviation": "Dutch Tweede Divisie",
+  "isTournament": false,
+  "country": "Netherlands",
+  "countryAbbr": "NED",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "season": null,
+  "seasonName": "Dutch Tweede Divisie"
  },
  {
   "slug": "ned.3.promotion.relegation",
@@ -1612,6 +2015,32 @@
   "seasonName": "2026-27 Dutch Vrouwen Eredivisie"
  },
  {
+  "slug": "ned.playoff.relegation",
+  "name": "Eredivisie Pro/Rel",
+  "shortName": "Eredivisie Pro/Rel",
+  "abbreviation": "Eredivisie Pro/Rel",
+  "isTournament": false,
+  "country": "Netherlands",
+  "countryAbbr": "NED",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+  "season": 2025,
+  "seasonName": "2025-26 Dutch Eredivisie Promotion/Relegation Playoffs"
+ },
+ {
+  "slug": "nga.1",
+  "name": "Nigerian Professional League",
+  "shortName": "Nigerian Pro League",
+  "abbreviation": "Nigerian Pro League",
+  "isTournament": false,
+  "country": "Nigeria",
+  "countryAbbr": "NGA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+  "season": 2025,
+  "seasonName": "2025-26 Nigerian Professional League"
+ },
+ {
   "slug": "nonfifa",
   "name": "Non-FIFA Friendly",
   "shortName": "NONFIFA",
@@ -1623,6 +2052,32 @@
   "logo": "/badges/friendly.svg",
   "season": 2026,
   "seasonName": "2026 Non-FIFA Friendly"
+ },
+ {
+  "slug": "concacaf.gold",
+  "name": "CONCACAF Gold Cup",
+  "shortName": "Gold Cup",
+  "abbreviation": "Gold Cup",
+  "isTournament": true,
+  "country": "North & Central America",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/59.png",
+  "season": 2025,
+  "seasonName": "2025 Concacaf Gold Cup"
+ },
+ {
+  "slug": "concacaf.u23",
+  "name": "CONCACAF U23 Tournament",
+  "shortName": "CONCACAF U23 Tournament",
+  "abbreviation": "Conc U23",
+  "isTournament": true,
+  "country": "North & Central America",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/59.png",
+  "season": 2012,
+  "seasonName": "2012 CONCACAF U23 Tournament"
  },
  {
   "slug": "concacaf.central.american.cup",
@@ -1646,7 +2101,7 @@
   "country": "North & Central America",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2298.png",
   "season": 2008,
   "seasonName": "2008 CONCACAF Champions Cup"
  },
@@ -1664,19 +2119,6 @@
   "seasonName": "2026 Concacaf Champions Cup"
  },
  {
-  "slug": "concacaf.gold",
-  "name": "CONCACAF Gold Cup",
-  "shortName": "Gold Cup",
-  "abbreviation": "Gold Cup",
-  "isTournament": true,
-  "country": "North & Central America",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/59.png",
-  "season": 2025,
-  "seasonName": "2025 Concacaf Gold Cup"
- },
- {
   "slug": "concacaf.nations.league",
   "name": "Concacaf Nations League",
   "shortName": "Concacaf Nations League",
@@ -1688,19 +2130,6 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2406.png",
   "season": 2026,
   "seasonName": "2026-27 Concacaf Nations League"
- },
- {
-  "slug": "concacaf.u23",
-  "name": "CONCACAF U23 Tournament",
-  "shortName": "CONCACAF U23 Tournament",
-  "abbreviation": "Conc U23",
-  "isTournament": true,
-  "country": "North & Central America",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "/badges/competition.svg",
-  "season": 2012,
-  "seasonName": "2012 CONCACAF U23 Tournament"
  },
  {
   "slug": "concacaf.womens.championship",
@@ -1724,7 +2153,7 @@
   "country": "North & Central America",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/59.png",
   "season": 2015,
   "seasonName": "2015 CONCACAF Confederations Playoff"
  },
@@ -1779,6 +2208,32 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/59.png",
   "season": 2024,
   "seasonName": "2024 Concacaf W Gold Cup"
+ },
+ {
+  "slug": "nir.1",
+  "name": "Northern Irish Premiership",
+  "shortName": "NIFL Premiership",
+  "abbreviation": "NIFL Premiership",
+  "isTournament": false,
+  "country": "Northern Ireland",
+  "countryAbbr": "NIR",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
+  "season": 2025,
+  "seasonName": "2025-26 NIFL Premiership"
+ },
+ {
+  "slug": "nor.2",
+  "name": "Norwegian 1. Division",
+  "shortName": "NOR.2",
+  "abbreviation": "NOR.2",
+  "isTournament": false,
+  "country": "Norway",
+  "countryAbbr": "NOR",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
+  "season": null,
+  "seasonName": ""
  },
  {
   "slug": "nor.1.promotion.relegation",
@@ -1846,6 +2301,19 @@
   "seasonName": "2026 Liga1 de Perú"
  },
  {
+  "slug": "per.supercopa",
+  "name": "Peruvian Supercopa",
+  "shortName": "Peruvian Supercopa",
+  "abbreviation": "Peruvian Supercopa",
+  "isTournament": true,
+  "country": "Peru",
+  "countryAbbr": "PER",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
+  "season": 2020,
+  "seasonName": "2020 Peruvian Supercopa"
+ },
+ {
   "slug": "por.1",
   "name": "Portuguese Liga",
   "shortName": "Liga Portugal",
@@ -1883,6 +2351,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/14.png",
   "season": 2026,
   "seasonName": "2026-27 Taca de Portugal"
+ },
+ {
+  "slug": "rou.1",
+  "name": "Romanian Liga 1",
+  "shortName": "Romanian Liga 1",
+  "abbreviation": "Romanian Liga 1",
+  "isTournament": false,
+  "country": "Romania",
+  "countryAbbr": "ROU",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rou.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rou.png",
+  "season": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/default-team-logo-500.png&w=100&h=100",
+  "seasonName": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/default-team-logo-500.png&w=100&h=100 Romanian Liga 1"
  },
  {
   "slug": "rus.1",
@@ -1930,11 +2411,24 @@
   "abbreviation": "Saudi Pro League",
   "isTournament": false,
   "country": "Saudi Arabia",
-  "countryAbbr": "",
-  "flag": null,
+  "countryAbbr": "KSA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
   "season": 2026,
   "seasonName": "2026-27 Saudi Pro League"
+ },
+ {
+  "slug": "sco.1.promotion.relegation",
+  "name": "SPFL Premiership Pro/Rel",
+  "shortName": "SPFL Premiership Pro/Rel",
+  "abbreviation": "SPFL Premiership Pro/Rel",
+  "isTournament": false,
+  "country": "Scotland",
+  "countryAbbr": "SCO",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/45.png",
+  "season": 2025,
+  "seasonName": "2025-26 Scottish Premiership Promotion/Relegation Playoffs"
  },
  {
   "slug": "sco.2",
@@ -2015,6 +2509,32 @@
   "seasonName": "2026-27 Scottish League Challenge Cup"
  },
  {
+  "slug": "sco.3",
+  "name": "Scottish League One",
+  "shortName": "SPFL League One",
+  "abbreviation": "SPFL League One",
+  "isTournament": false,
+  "country": "Scotland",
+  "countryAbbr": "SCO",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/47.png",
+  "season": 2025,
+  "seasonName": "2025-26 Scottish League One"
+ },
+ {
+  "slug": "sco.4",
+  "name": "Scottish League Two",
+  "shortName": "Scottish League Two",
+  "abbreviation": "Scottish League Two",
+  "isTournament": false,
+  "country": "Scotland",
+  "countryAbbr": "SCO",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+  "season": 2025,
+  "seasonName": "2025 Scottish League Two"
+ },
+ {
   "slug": "sco.1",
   "name": "Scottish Premiership",
   "shortName": "SPFL Premiership",
@@ -2028,17 +2548,30 @@
   "seasonName": "2026-27 Scottish Premiership"
  },
  {
-  "slug": "sco.1.promotion.relegation",
-  "name": "SPFL Premiership Pro/Rel",
-  "shortName": "SPFL Premiership Pro/Rel",
-  "abbreviation": "SPFL Premiership Pro/Rel",
+  "slug": "sgp.1",
+  "name": "Singaporean Premier League",
+  "shortName": "Singapore Premier League",
+  "abbreviation": "Singapore Premier League",
   "isTournament": false,
-  "country": "Scotland",
-  "countryAbbr": "SCO",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/45.png",
+  "country": "Singapore",
+  "countryAbbr": "SGP",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sgp.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2338.png",
   "season": 2025,
-  "seasonName": "2025-26 Scottish Premiership Promotion/Relegation Playoffs"
+  "seasonName": "2025-26 Singaporean Premier League"
+ },
+ {
+  "slug": "rsa.2",
+  "name": "South African First Division",
+  "shortName": "South African First Division",
+  "abbreviation": "South African First Division",
+  "isTournament": false,
+  "country": "South Africa",
+  "countryAbbr": "RSA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
+  "season": 2025,
+  "seasonName": "2025-26 South African National First Division"
  },
  {
   "slug": "rsa.1",
@@ -2117,6 +2650,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/83.png",
   "season": 2025,
   "seasonName": "2025 Copa América Femenina"
+ },
+ {
+  "slug": "conmebol.america_qual",
+  "name": "Copa América Qualifying",
+  "shortName": "Copa América Qualifying",
+  "abbreviation": "Copa América Qualifying",
+  "isTournament": true,
+  "country": "South America",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/83.png",
+  "season": 2016,
+  "seasonName": "2016 Copa América Qualifying"
  },
  {
   "slug": "esp.1",
@@ -2236,6 +2782,71 @@
   "seasonName": "2026 Swedish Allsvenskan"
  },
  {
+  "slug": "swe.2",
+  "name": "Swedish SuperEttan",
+  "shortName": "SWE.2",
+  "abbreviation": "SWE.2",
+  "isTournament": false,
+  "country": "Sweden",
+  "countryAbbr": "SWE",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/16.png",
+  "season": null,
+  "seasonName": ""
+ },
+ {
+  "slug": "sui.2",
+  "name": "Swiss Challenge League",
+  "shortName": "SUI.2",
+  "abbreviation": "SUI.2",
+  "isTournament": false,
+  "country": "Switzerland",
+  "countryAbbr": "SUI",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+  "season": null,
+  "seasonName": ""
+ },
+ {
+  "slug": "sui.1",
+  "name": "Swiss Super League",
+  "shortName": "Swiss Super League",
+  "abbreviation": "Swiss Super League",
+  "isTournament": false,
+  "country": "Switzerland",
+  "countryAbbr": "SUI",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/17.png",
+  "season": 2025,
+  "seasonName": "2025-26 Swiss Super League"
+ },
+ {
+  "slug": "tha.1",
+  "name": "Thai League 1",
+  "shortName": "Thai Premier League",
+  "abbreviation": "Thai Premier League",
+  "isTournament": false,
+  "country": "Thailand",
+  "countryAbbr": "THA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/tha.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2341.png",
+  "season": 2025,
+  "seasonName": "2025-26 Thai League 1"
+ },
+ {
+  "slug": "tur.2",
+  "name": "Turkish 1. Lig",
+  "shortName": "TUR.2",
+  "abbreviation": "TUR.2",
+  "isTournament": false,
+  "country": "Türkiye",
+  "countryAbbr": "TUR",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png",
+  "season": null,
+  "seasonName": ""
+ },
+ {
   "slug": "tur.1",
   "name": "Turkish Super Lig",
   "shortName": "Turkish Super Lig",
@@ -2254,64 +2865,12 @@
   "shortName": "MLS",
   "abbreviation": "MLS",
   "isTournament": false,
-  "country": "United States",
-  "countryAbbr": "",
-  "flag": null,
+  "country": "USA",
+  "countryAbbr": "USA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
   "season": 2026,
   "seasonName": "2026 MLS"
- },
- {
-  "slug": "usa.nwsl.cup",
-  "name": "NWSL Challenge Cup",
-  "shortName": "NWSL Challenge Cup",
-  "abbreviation": "NWSL Challenge Cup",
-  "isTournament": false,
-  "country": "United States",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2445.png",
-  "season": 2027,
-  "seasonName": "2027 NWSL Challenge Cup"
- },
- {
-  "slug": "usa.open",
-  "name": "U.S. Open Cup",
-  "shortName": "U.S. Open Cup",
-  "abbreviation": "U.S. Open Cup",
-  "isTournament": true,
-  "country": "United States",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/69.png",
-  "season": 2026,
-  "seasonName": "2026 U.S. Open Cup"
- },
- {
-  "slug": "uru.1",
-  "name": "Liga AUF Uruguaya",
-  "shortName": "Liga AUF Uruguaya",
-  "abbreviation": "Liga AUF Uruguaya",
-  "isTournament": false,
-  "country": "Uruguay",
-  "countryAbbr": "URU",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1592.png",
-  "season": 2026,
-  "seasonName": "2026 Liga AUF Uruguaya"
- },
- {
-  "slug": "uru.2",
-  "name": "URU2",
-  "shortName": "Segunda",
-  "abbreviation": "Seg",
-  "isTournament": false,
-  "country": "Uruguay",
-  "countryAbbr": "URU",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1592.png",
-  "season": 2011,
-  "seasonName": "2011/12 Segunda División de Uruguay"
  },
  {
   "slug": "usa.ncaa.m.1",
@@ -2351,6 +2910,45 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2323.png",
   "season": 2026,
   "seasonName": "2026 NWSL"
+ },
+ {
+  "slug": "usa.nwsl.cup",
+  "name": "NWSL Challenge Cup",
+  "shortName": "NWSL Challenge Cup",
+  "abbreviation": "NWSL Challenge Cup",
+  "isTournament": false,
+  "country": "USA",
+  "countryAbbr": "USA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2445.png",
+  "season": 2027,
+  "seasonName": "2027 NWSL Challenge Cup"
+ },
+ {
+  "slug": "usa.nwsl.summer.cup",
+  "name": "NWSL X Liga MX Femenil Summer Cup",
+  "shortName": "NWSL X Liga MX Femenil Summe",
+  "abbreviation": "NWSL X Liga MX Femenil Summe",
+  "isTournament": true,
+  "country": "USA",
+  "countryAbbr": "USA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2323.png",
+  "season": 2024,
+  "seasonName": "2024 NWSL X Liga MX Femenil Summer Cup"
+ },
+ {
+  "slug": "usa.open",
+  "name": "U.S. Open Cup",
+  "shortName": "U.S. Open Cup",
+  "abbreviation": "U.S. Open Cup",
+  "isTournament": true,
+  "country": "USA",
+  "countryAbbr": "USA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/69.png",
+  "season": 2026,
+  "seasonName": "2026 U.S. Open Cup"
  },
  {
   "slug": "usa.usl.1",
@@ -2405,6 +3003,45 @@
   "seasonName": "2026 USL Super League"
  },
  {
+  "slug": "uga.1",
+  "name": "Ugandan Premier League",
+  "shortName": "UGA",
+  "abbreviation": "Uganda Premier League",
+  "isTournament": false,
+  "country": "Uganda",
+  "countryAbbr": "UGA",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uga.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/uga.png",
+  "season": 2025,
+  "seasonName": "2025-26 Ugandan Premier League"
+ },
+ {
+  "slug": "uru.1",
+  "name": "Liga AUF Uruguaya",
+  "shortName": "Liga AUF Uruguaya",
+  "abbreviation": "Liga AUF Uruguaya",
+  "isTournament": false,
+  "country": "Uruguay",
+  "countryAbbr": "URU",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1592.png",
+  "season": 2026,
+  "seasonName": "2026 Liga AUF Uruguaya"
+ },
+ {
+  "slug": "uru.2",
+  "name": "URU2",
+  "shortName": "Segunda",
+  "abbreviation": "Seg",
+  "isTournament": false,
+  "country": "Uruguay",
+  "countryAbbr": "URU",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1592.png",
+  "season": 2011,
+  "seasonName": "2011/12 Segunda División de Uruguay"
+ },
+ {
   "slug": "ven.1",
   "name": "Primera División de Venezuela",
   "shortName": "Liga FUTVE",
@@ -2416,6 +3053,32 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1947.png",
   "season": 2026,
   "seasonName": "2026 Liga FUTVE"
+ },
+ {
+  "slug": "wal.1",
+  "name": "Welsh Premier League",
+  "shortName": "Welsh Premier League",
+  "abbreviation": "Welsh Premier League",
+  "isTournament": false,
+  "country": "Wales",
+  "countryAbbr": "WAL",
+  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
+  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
+  "season": 2024,
+  "seasonName": "2024-25 Welsh Premier League"
+ },
+ {
+  "slug": "fifa.w.algarve",
+  "name": "Algarve Cup",
+  "shortName": "Algarve Cup",
+  "abbreviation": "Algarve Cup",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/3961.png",
+  "season": 2009,
+  "seasonName": "2009 Algarve Cup"
  },
  {
   "slug": "global.gulf_cup",
@@ -2442,19 +3105,6 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2381.png",
   "season": 2023,
   "seasonName": "2023 Arnold Clark Cup"
- },
- {
-  "slug": "fifa.w.concacaf.olympicsq",
-  "name": "Concacaf Women's Olympic Qualifying",
-  "shortName": "Concacaf Women's Olympic Qualifying",
-  "abbreviation": "Concacaf Women's Olympic Qualifying",
-  "isTournament": true,
-  "country": "World",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "/badges/competition.svg",
-  "season": 2020,
-  "seasonName": "2020 CONCACAF Women's Olympic Qualifying "
  },
  {
   "slug": "fifa.conmebol.olympicsq",
@@ -2496,6 +3146,19 @@
   "seasonName": "2026 CONMEBOL-UEFA Cup of Champions"
  },
  {
+  "slug": "fifa.w.concacaf.olympicsq",
+  "name": "Concacaf Women's Olympic Qualifying",
+  "shortName": "Concacaf Women's Olympic Qualifying",
+  "abbreviation": "Concacaf Women's Olympic Qualifying",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/59.png",
+  "season": 2020,
+  "seasonName": "2020 CONCACAF Women's Olympic Qualifying "
+ },
+ {
   "slug": "fifa.cwc",
   "name": "FIFA Club World Cup",
   "shortName": "Club World Cup",
@@ -2509,6 +3172,19 @@
   "seasonName": "2025 FIFA Club World Cup"
  },
  {
+  "slug": "fifa.confederations",
+  "name": "FIFA Confederations Cup",
+  "shortName": "FIFA Confederations Cup",
+  "abbreviation": "FIFA Confederations Cup",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "Confederations Cup",
+  "season": "https://a.espncdn.com/i/leaguelogos/soccer/500/57.png",
+  "seasonName": "https://a.espncdn.com/i/leaguelogos/soccer/500/57.png FIFA Confederations Cup"
+ },
+ {
   "slug": "fifa.wworldq.uefa",
   "name": "FIFA Women's World Cup Qualifying - UEFA",
   "shortName": "WWCQ - UEFA",
@@ -2520,6 +3196,32 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/60.png",
   "season": 2026,
   "seasonName": "2027 FIFA Women's World Cup Qualifying - UEFA"
+ },
+ {
+  "slug": "fifa.worldq.afc.conmebol",
+  "name": "FIFA World Cup Qualifying - AFC/CONMEBOL Playoff",
+  "shortName": "FIFA World Cup Qualifying -",
+  "abbreviation": "FIFA World Cup Qualifying -",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/4.png",
+  "season": 2022,
+  "seasonName": "2022 FIFA World Cup Qualifying - AFC/CONMEBOL Playoff"
+ },
+ {
+  "slug": "fifa.worldq.concacaf.ofc",
+  "name": "FIFA World Cup Qualifying - Concacaf/OFC Playoff",
+  "shortName": "FIFA World Cup Qualifying -",
+  "abbreviation": "FIFA World Cup Qualifying -",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/4.png",
+  "season": 2022,
+  "seasonName": "2022 FIFA World Cup Qualifying - Concacaf/OFC Playoff"
  },
  {
   "slug": "fifa.shebelieves",
@@ -2556,7 +3258,7 @@
   "country": "World",
   "countryAbbr": "",
   "flag": null,
-  "logo": "/badges/competition.svg",
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/4.png",
   "season": 2024,
   "seasonName": "2024 Intercontinental Cup"
  },
@@ -2572,6 +3274,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/53.png",
   "season": 2026,
   "seasonName": "2026 International Friendly"
+ },
+ {
+  "slug": "global.toulon",
+  "name": "Maurice Revello Tournament",
+  "shortName": "Maurice Revello Tournament",
+  "abbreviation": "Maurice Revello Tournament",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/11109.png",
+  "season": 2026,
+  "seasonName": "2026 Maurice Revello Tournament"
  },
  {
   "slug": "fifa.concacaf.olympicsq",
@@ -2626,19 +3341,6 @@
   "seasonName": "2025 Pinatar Cup"
  },
  {
-  "slug": "fifa.world.u17",
-  "name": "U-17 World Cup",
-  "shortName": "FIFA U-17 World Cup",
-  "abbreviation": "FIFA U-17 World Cup",
-  "isTournament": true,
-  "country": "World",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png",
-  "season": 2026,
-  "seasonName": "2026 FIFA U17 World Cup"
- },
- {
   "slug": "fifa.wworld.u17",
   "name": "U-17 WWC",
   "shortName": "FIFA U-17 Women's World Cup",
@@ -2650,6 +3352,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/60.png",
   "season": 2026,
   "seasonName": "2026 FIFA U17 Women's World Cup"
+ },
+ {
+  "slug": "fifa.world.u17",
+  "name": "U-17 World Cup",
+  "shortName": "FIFA U-17 World Cup",
+  "abbreviation": "FIFA U-17 World Cup",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png",
+  "season": 2026,
+  "seasonName": "2026 FIFA U17 World Cup"
  },
  {
   "slug": "fifa.world.u20",
@@ -2691,6 +3406,19 @@
   "seasonName": "2026 FIFA World Cup Qualifying - Playoff Tournament"
  },
  {
+  "slug": "fifa.wwcq.ply",
+  "name": "WWCQ - Playoff Tournament",
+  "shortName": "WWCQ - Playoff Tournament",
+  "abbreviation": "WWCQ - Playoff Tournament",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/60.png",
+  "season": 2026,
+  "seasonName": "2027 FIFA Women's World Cup Qualifying - Playoff Tournament"
+ },
+ {
   "slug": "fifa.w.champions_cup",
   "name": "Women's Champions Cup",
   "shortName": "Women's Champions Cup",
@@ -2715,6 +3443,19 @@
   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2381.png",
   "season": 2023,
   "seasonName": "2023 CONMEBOL-UEFA Women's Cup of Champions"
+ },
+ {
+  "slug": "global.wchamps_cup",
+  "name": "Women's International Champions Cup",
+  "shortName": "Women's International Champi",
+  "abbreviation": "Women's International Champi",
+  "isTournament": true,
+  "country": "World",
+  "countryAbbr": "",
+  "flag": null,
+  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/60.png",
+  "season": 2022,
+  "seasonName": "2022 Women's International Champions Cup"
  },
  {
   "slug": "fifa.friendly.w",
@@ -2847,331 +3588,6 @@
   "seasonName": "2026 World Cup Qualifying - UEFA"
  },
  {
-  "slug": "fifa.wwcq.ply",
-  "name": "WWCQ - Playoff Tournament",
-  "shortName": "WWCQ - Playoff Tournament",
-  "abbreviation": "WWCQ - Playoff Tournament",
-  "isTournament": true,
-  "country": "World",
-  "countryAbbr": "",
-  "flag": null,
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/60.png",
-  "season": 2026,
-  "seasonName": "2027 FIFA Women's World Cup Qualifying - Playoff Tournament"
- },
- {
-  "slug": "sui.1",
-  "name": "Swiss Super League",
-  "shortName": "Swiss Super League",
-  "abbreviation": "Swiss Super League",
-  "isTournament": false,
-  "country": "Switzerland",
-  "countryAbbr": "SUI",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/17.png",
-  "season": 2025,
-  "seasonName": "2025-26 Swiss Super League"
- },
- {
-  "slug": "sui.2",
-  "name": "Swiss Challenge League",
-  "shortName": "SUI.2",
-  "abbreviation": "SUI.2",
-  "isTournament": false,
-  "country": "Switzerland",
-  "countryAbbr": "SUI",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "aut.2",
-  "name": "Austrian Division I",
-  "shortName": "AUT.2",
-  "abbreviation": "AUT.2",
-  "isTournament": false,
-  "country": "Austria",
-  "countryAbbr": "AUT",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/5.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "cze.1",
-  "name": "Czech First League",
-  "shortName": "CMFS",
-  "abbreviation": "CMFS",
-  "isTournament": false,
-  "country": "Czechia",
-  "countryAbbr": "CZE",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "isr.1",
-  "name": "Israeli Premier League",
-  "shortName": "Israeli Premier League",
-  "abbreviation": "Israeli Premier League",
-  "isTournament": false,
-  "country": "Israel",
-  "countryAbbr": "ISR",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png",
-  "season": 2024,
-  "seasonName": "2024-25 Israeli Premier League"
- },
- {
-  "slug": "fin.1",
-  "name": "Finnish Veikkausliiga",
-  "shortName": "Finnish Veikkausliga",
-  "abbreviation": "Finnish Veikkausliga",
-  "isTournament": false,
-  "country": "Finland",
-  "countryAbbr": "FIN",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "nor.2",
-  "name": "Norwegian 1. Division",
-  "shortName": "NOR.2",
-  "abbreviation": "NOR.2",
-  "isTournament": false,
-  "country": "Norway",
-  "countryAbbr": "NOR",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "swe.2",
-  "name": "Swedish SuperEttan",
-  "shortName": "SWE.2",
-  "abbreviation": "SWE.2",
-  "isTournament": false,
-  "country": "Sweden",
-  "countryAbbr": "SWE",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/16.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "den.2",
-  "name": "Danish 1. Division",
-  "shortName": "1. Division",
-  "abbreviation": "1. Division",
-  "isTournament": false,
-  "country": "Denmark",
-  "countryAbbr": "DEN",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "tur.2",
-  "name": "Turkish 1. Lig",
-  "shortName": "TUR.2",
-  "abbreviation": "TUR.2",
-  "isTournament": false,
-  "country": "Türkiye",
-  "countryAbbr": "TUR",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/18.png",
-  "season": null,
-  "seasonName": ""
- },
- {
-  "slug": "cyp.1",
-  "name": "Cypriot First Division",
-  "shortName": "Cypriot First Division",
-  "abbreviation": "Cypriot First Division",
-  "isTournament": false,
-  "country": "Cyprus",
-  "countryAbbr": "CYP",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
-  "season": 2025,
-  "seasonName": "2025-26 Cypriot First Division"
- },
- {
-  "slug": "mlt.1",
-  "name": "Maltese Premier League",
-  "shortName": "Maltese Premier League",
-  "abbreviation": "Maltese Premier League",
-  "isTournament": false,
-  "country": "Malta",
-  "countryAbbr": "MLT",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png",
-  "season": 2024,
-  "seasonName": "2024-25 Maltese Premier League"
- },
- {
-  "slug": "wal.1",
-  "name": "Welsh Premier League",
-  "shortName": "Welsh Premier League",
-  "abbreviation": "Welsh Premier League",
-  "isTournament": false,
-  "country": "Wales",
-  "countryAbbr": "WAL",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
-  "season": 2024,
-  "seasonName": "2024-25 Welsh Premier League"
- },
- {
-  "slug": "nir.1",
-  "name": "Northern Irish Premiership",
-  "shortName": "NIFL Premiership",
-  "abbreviation": "NIFL Premiership",
-  "isTournament": false,
-  "country": "Northern Ireland",
-  "countryAbbr": "NIR",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
-  "season": 2025,
-  "seasonName": "2025-26 NIFL Premiership"
- },
- {
-  "slug": "irl.1",
-  "name": "Irish Premier Division",
-  "shortName": "Irish Premier Division",
-  "abbreviation": "Irish Premier Division",
-  "isTournament": false,
-  "country": "Ireland",
-  "countryAbbr": "IRL",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/irl.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/116.png",
-  "season": 2026,
-  "seasonName": "2026 League of Ireland Premier Division"
- },
- {
-  "slug": "tha.1",
-  "name": "Thai League 1",
-  "shortName": "Thai Premier League",
-  "abbreviation": "Thai Premier League",
-  "isTournament": false,
-  "country": "Thailand",
-  "countryAbbr": "THA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/tha.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2341.png",
-  "season": 2025,
-  "seasonName": "2025-26 Thai League 1"
- },
- {
-  "slug": "idn.1",
-  "name": "Indonesian Super League",
-  "shortName": "Indonesian Super League",
-  "abbreviation": "Indonesian Super League",
-  "isTournament": false,
-  "country": "Indonesia",
-  "countryAbbr": "IDN",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/idn.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2336.png",
-  "season": 2025,
-  "seasonName": "2025-26 Indonesian Super League"
- },
- {
-  "slug": "mys.1",
-  "name": "Malaysian Super League",
-  "shortName": "Malaysian Super League",
-  "abbreviation": "Malaysian Super League",
-  "isTournament": false,
-  "country": "Malaysia",
-  "countryAbbr": "MAS",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mas.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2340.png",
-  "season": 2025,
-  "seasonName": "2025-26 Malaysian Super League"
- },
- {
-  "slug": "sgp.1",
-  "name": "Singaporean Premier League",
-  "shortName": "Singapore Premier League",
-  "abbreviation": "Singapore Premier League",
-  "isTournament": false,
-  "country": "Singapore",
-  "countryAbbr": "SGP",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sgp.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2338.png",
-  "season": 2025,
-  "seasonName": "2025-26 Singaporean Premier League"
- },
- {
-  "slug": "rsa.2",
-  "name": "South African First Division",
-  "shortName": "South African First Division",
-  "abbreviation": "South African First Division",
-  "isTournament": false,
-  "country": "South Africa",
-  "countryAbbr": "RSA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
-  "season": 2025,
-  "seasonName": "2025-26 South African National First Division"
- },
- {
-  "slug": "nga.1",
-  "name": "Nigerian Professional League",
-  "shortName": "Nigerian Pro League",
-  "abbreviation": "Nigerian Pro League",
-  "isTournament": false,
-  "country": "Nigeria",
-  "countryAbbr": "NGA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
-  "season": 2025,
-  "seasonName": "2025-26 Nigerian Professional League"
- },
- {
-  "slug": "gha.1",
-  "name": "Ghanaian Premier League",
-  "shortName": "Ghanaian Premier League",
-  "abbreviation": "Ghanaian Premier League",
-  "isTournament": false,
-  "country": "Ghana",
-  "countryAbbr": "GHA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
-  "season": 2025,
-  "seasonName": "2025-26 Ghanaian Premier League"
- },
- {
-  "slug": "ken.1",
-  "name": "Kenyan Premier League",
-  "shortName": "Kenyan Premier League",
-  "abbreviation": "Kenyan Premier League",
-  "isTournament": false,
-  "country": "Kenya",
-  "countryAbbr": "KEN",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ken.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ken.png",
-  "season": 2025,
-  "seasonName": "2025-26 Kenyan Premier League"
- },
- {
-  "slug": "uga.1",
-  "name": "Ugandan Premier League",
-  "shortName": "UGA",
-  "abbreviation": "Uganda Premier League",
-  "isTournament": false,
-  "country": "Uganda",
-  "countryAbbr": "UGA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uga.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/uga.png",
-  "season": 2025,
-  "seasonName": "2025-26 Ugandan Premier League"
- },
- {
   "slug": "zam.1",
   "name": "Zambian Super League",
   "shortName": "Zambian Super League",
@@ -3196,83 +3612,5 @@
   "logo": "https://a.espncdn.com/i/teamlogos/countries/500/zim.png",
   "season": 2025,
   "seasonName": "2025 Zimbabwean Premiership"
- },
- {
-  "slug": "col.2",
-  "name": "Colombian Primera B",
-  "shortName": "Colombian Primera B",
-  "abbreviation": "Colombian Primera B",
-  "isTournament": false,
-  "country": "Colombia",
-  "countryAbbr": "COL",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2295.png",
-  "season": 2026,
-  "seasonName": "2026 Colombia Segunda División"
- },
- {
-  "slug": "arg.4",
-  "name": "Argentine Primera C",
-  "shortName": "Argentine Primera C",
-  "abbreviation": "Argentine Primera C",
-  "isTournament": false,
-  "country": "Argentina",
-  "countryAbbr": "ARG",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2301.png",
-  "season": 2026,
-  "seasonName": "2026 Primera División C de Argentina"
- },
- {
-  "slug": "bra.3",
-  "name": "Brazilian Serie C",
-  "shortName": "Brasileiro C",
-  "abbreviation": "Brazil Serie C",
-  "isTournament": false,
-  "country": "Brazil",
-  "countryAbbr": "BRA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-  "season": 2026,
-  "seasonName": "2026 Brasileiro C"
- },
- {
-  "slug": "bra.4",
-  "name": "Brazilian Serie D",
-  "shortName": "Brazilian Serie D",
-  "abbreviation": "BRASILEIROD",
-  "isTournament": false,
-  "country": "Brazil",
-  "countryAbbr": "BRA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-  "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-  "season": 2026,
-  "seasonName": "2026 Brazilian Serie D"
- },
- {
-  "slug": "sco.3",
-  "name": "Scottish League One",
-  "shortName": "SPFL League One",
-  "abbreviation": "SPFL League One",
-  "isTournament": false,
-  "country": "Scotland",
-  "countryAbbr": "SCO",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/47.png",
-  "season": 2025,
-  "seasonName": "2025-26 Scottish League One"
- },
- {
-  "slug": "ita.3",
-  "name": "Italian Serie C1-A",
-  "shortName": "ITA.3",
-  "abbreviation": "ITA.3",
-  "isTournament": false,
-  "country": "Italy",
-  "countryAbbr": "ITA",
-  "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
-  "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png",
-  "season": null,
-  "seasonName": ""
  }
 ]

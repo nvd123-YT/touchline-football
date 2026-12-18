@@ -1336,65 +1336,116 @@ function normRosterAthlete(athlete) {
 }
 
 const TEAM_COMPETITION_SKIP = /friendly|nonfifa|champs_cup|joan_gamper/i;
+const TEAM_EURO_COMPETITIONS = /^(uefa\.(champions|europa|europa\.conf)|conmebol\.(libertadores|sudamericana)|afc\.champions|caf\.champions|concacaf\.champions)/i;
+
+async function getTeamContext(slug, teamId) {
+  return withCache(`team-context:${teamId}`, 600000, async () => {
+    const [coreTeamRes, leaguesRes, detailRes] = await Promise.allSettled([
+      getJson(`${CORE}/teams/${teamId}`, { ttl: 21600000, timeout: 13000 }),
+      getJson(`${CORE}/teams/${teamId}/leagues?limit=50`, { ttl: 21600000, timeout: 13000 }),
+      safeGetJson(`${SITE}/${slug}/teams/${teamId}`, { ttl: 600000, timeout: 13000 }),
+    ]);
+    const coreTeam = coreTeamRes.status === 'fulfilled' ? coreTeamRes.value || {} : {};
+    const detail = detailRes.status === 'fulfilled' ? detailRes.value?.team || {} : {};
+    const leagueRefs =
+      leaguesRes.status === 'fulfilled' && Array.isArray(leaguesRes.value?.items)
+        ? leaguesRes.value.items
+        : [];
+    const defaultSlug = slugFromRef(coreTeam.defaultLeague?.$ref);
+    let primarySlug = defaultSlug && LEAGUE_MAP.has(defaultSlug) ? defaultSlug : slug;
+    if (!LEAGUE_MAP.has(primarySlug) && LEAGUE_MAP.has(slug)) primarySlug = slug;
+    const candidateSlugs = [];
+    const addSlug = (value) => {
+      if (
+        value &&
+        LEAGUE_MAP.has(value) &&
+        !TEAM_COMPETITION_SKIP.test(value) &&
+        !candidateSlugs.includes(value)
+      ) {
+        candidateSlugs.push(value);
+      }
+    };
+    addSlug(primarySlug);
+    for (const item of leagueRefs) addSlug(slugFromRef(item.$ref));
+    addSlug(slug);
+    return {
+      requestedLeague: getLeague(slug),
+      coreTeam,
+      detail,
+      leagueRefs,
+      primarySlug,
+      teamSlugs: candidateSlugs.slice(0, 8),
+      candidateSlugs,
+    };
+  });
+}
+
+async function fetchTeamCompetitionSchedule(compSlug, compSeason, teamId, fullSeason = false) {
+  const compLeague = getLeague(compSlug);
+  const requests = [
+    safeGetJson(`${SITE}/${compSlug}/teams/${teamId}/schedule`, {
+      ttl: 300000,
+      timeout: 13000,
+    }),
+  ];
+  if (fullSeason && compSeason) {
+    for (const year of [compSeason, compSeason + 1]) {
+      requests.push(
+        safeGetJson(`${SITE}/${compSlug}/scoreboard?dates=${year}&limit=500`, {
+          ttl: 180000,
+          timeout: 15000,
+        }),
+      );
+    }
+  }
+  const [scheduleData, ...yearLists] = await Promise.all(requests);
+  const scheduleEvents = Array.isArray(scheduleData?.events) ? scheduleData.events : [];
+  const yearEvents = yearLists
+    .flatMap((list) => (Array.isArray(list?.events) ? list.events : []))
+    .filter((event) => {
+      const year = event?.season?.year;
+      if (year === undefined || year === null || Number(year) !== compSeason) return false;
+      const competitors = event?.competitions?.[0]?.competitors || [];
+      return competitors.some(
+        (competitor) => String(competitor?.team?.id ?? competitor?.id ?? '') === String(teamId),
+      );
+    });
+  const rawSchedule = uniqueBy([...scheduleEvents, ...yearEvents], (event) => String(event.id));
+  const schedule = uniqueBy(
+    rawSchedule
+      .map((event) => normalizeMatch(event, compLeague))
+      .filter((match) => match.id && match.home.name !== 'Unknown team' && match.away.name !== 'Unknown team'),
+    (match) => match.id,
+  ).sort((a, b) => new Date(b.date) - new Date(a.date));
+  const upcoming = schedule
+    .filter((match) => match.status.state === 'pre')
+    .sort((a, b) => new Date(a.date) - new Date(b.date));
+  return { schedule, upcoming, nextMatch: upcoming[0] || null };
+}
 
 async function getTeamBundle(slug, teamId, seasonParam) {
-  const requestedLeague = getLeague(slug);
-  const [coreTeamRes, leaguesRes, detailRes, rosterRes] = await Promise.allSettled([
-    getJson(`${CORE}/teams/${teamId}`, { ttl: 21600000, timeout: 13000 }),
-    getJson(`${CORE}/teams/${teamId}/leagues?limit=50`, { ttl: 21600000, timeout: 13000 }),
-    getJson(`${SITE}/${slug}/teams/${teamId}`, { ttl: 600000, timeout: 13000 }),
-    getJson(`${SITE}/${slug}/teams/${teamId}/roster`, { ttl: 21600000, timeout: 13000 }),
+  const [ctx, rosterRes] = await Promise.all([
+    getTeamContext(slug, teamId),
+    safeGetJson(`${SITE}/${slug}/teams/${teamId}/roster`, { ttl: 21600000, timeout: 13000 }),
   ]);
-
-  const coreTeam = coreTeamRes.status === 'fulfilled' ? coreTeamRes.value || {} : {};
-  const detail = detailRes.status === 'fulfilled' ? detailRes.value?.team || {} : {};
-  let rosterRaw =
-    rosterRes.status === 'fulfilled' && Array.isArray(rosterRes.value?.athletes)
-      ? rosterRes.value.athletes
-      : [];
-  const leagueRefs =
-    leaguesRes.status === 'fulfilled' && Array.isArray(leaguesRes.value?.items)
-      ? leaguesRes.value.items
-      : [];
-
-  const defaultSlug = slugFromRef(coreTeam.defaultLeague?.$ref);
-  let primarySlug = defaultSlug && LEAGUE_MAP.has(defaultSlug) ? defaultSlug : slug;
-  if (!LEAGUE_MAP.has(primarySlug) && LEAGUE_MAP.has(slug)) primarySlug = slug;
-
-  const candidateSlugs = [];
-  const addSlug = (value) => {
-    if (
-      value &&
-      LEAGUE_MAP.has(value) &&
-      !TEAM_COMPETITION_SKIP.test(value) &&
-      !candidateSlugs.includes(value)
-    ) {
-      candidateSlugs.push(value);
-    }
-  };
-  addSlug(primarySlug);
-  for (const item of leagueRefs) addSlug(slugFromRef(item.$ref));
-  addSlug(slug);
-  const teamSlugs = candidateSlugs.slice(0, 8);
+  const { requestedLeague, coreTeam, detail, primarySlug, teamSlugs } = ctx;
+  let rosterRaw = Array.isArray(rosterRes?.athletes) ? rosterRes.athletes : [];
 
   const competitionsRaw = await pMap(teamSlugs, 4, async (compSlug) => {
     const compLeague = getLeague(compSlug);
     const defaultStandings = await getStandings(compSlug, undefined);
     const compSeason =
       Number(defaultStandings.season) || Number(compLeague.season) || currentYear();
-    const [standings, statsCore, scheduleData] = await Promise.all([
+    const [standings, statsCore] = await Promise.all([
       defaultStandings.groups.length
         ? Promise.resolve(defaultStandings)
         : getStandings(compSlug, compSeason),
       safeGetJson(`${CORE}/leagues/${compSlug}/seasons/${compSeason}/types/1/teams/${teamId}/statistics`, {
-        ttl: 600000,
-        timeout: 13000,
-      }),
-      safeGetJson(`${SITE}/${compSlug}/teams/${teamId}/schedule`, {
-        ttl: 300000,
+        ttl: 1800000,
         timeout: 13000,
       }),
     ]);
+    const { schedule } = await fetchTeamCompetitionSchedule(compSlug, compSeason, teamId, false);
 
     let standingsRow = null;
     for (const group of standings.groups || []) {
@@ -1404,32 +1455,6 @@ async function getTeamBundle(slug, teamId, seasonParam) {
         break;
       }
     }
-
-    const scheduleEvents = Array.isArray(scheduleData?.events) ? scheduleData.events : [];
-    const yearLists = await pMap([compSeason, compSeason + 1], 2, (year) =>
-      safeGetJson(`${SITE}/${compSlug}/scoreboard?dates=${year}&limit=500`, {
-        ttl: 180000,
-        timeout: 15000,
-      }),
-    );
-    const yearEvents = yearLists
-      .flatMap((list) => (Array.isArray(list?.events) ? list.events : []))
-      .filter((event) => {
-        const year = event?.season?.year;
-        if (year === undefined || year === null || Number(year) !== compSeason) return false;
-        const competitors = event?.competitions?.[0]?.competitors || [];
-        return competitors.some(
-          (competitor) =>
-            String(competitor?.team?.id ?? competitor?.id ?? '') === String(teamId),
-        );
-      });
-    const rawSchedule = uniqueBy([...scheduleEvents, ...yearEvents], (event) => String(event.id));
-    const schedule = uniqueBy(
-      rawSchedule
-        .map((event) => normalizeMatch(event, compLeague))
-        .filter((match) => match.id && match.home.name !== 'Unknown team' && match.away.name !== 'Unknown team'),
-      (match) => match.id,
-    ).sort((a, b) => new Date(b.date) - new Date(a.date));
     const compUpcoming = schedule
       .filter((match) => match.status.state === 'pre')
       .sort((a, b) => new Date(a.date) - new Date(b.date));
@@ -1510,33 +1535,7 @@ async function getTeamBundle(slug, teamId, seasonParam) {
 
   const primaryLeague = getLeague(primarySlug);
   const primarySeason = Number(primary?.season) || Number(primaryLeague.season) || currentYear();
-  const historyYears = [];
-  for (let offset = 1; offset <= 8; offset += 1) historyYears.push(primarySeason - offset);
-  const historyRows = await pMap(historyYears, 4, async (year) => {
-    const standings = await getStandings(primarySlug, year);
-    for (const group of standings.groups || []) {
-      const row = group.entries.find((entry) => entry.team.id === String(teamId));
-      if (row) {
-        return {
-          season: year,
-          seasonLabel: seasonRange(year),
-          competition: primaryLeague.name,
-          rank: row.rank,
-          played: row.played,
-          wins: row.wins,
-          draws: row.draws,
-          losses: row.losses,
-          goalsFor: row.goalsFor,
-          goalsAgainst: row.goalsAgainst,
-          goalDifference: row.goalDifference,
-          points: row.points,
-          groupName: group.name || '',
-        };
-      }
-    }
-    return null;
-  });
-  const history = historyRows.filter(Boolean).sort((a, b) => b.season - a.season);
+  const history = [];
 
   const nextEventsRaw = Array.isArray(detail.nextEvent) ? detail.nextEvent : [];
   const nextEvents = nextEventsRaw
@@ -1581,6 +1580,115 @@ async function getTeamBundle(slug, teamId, seasonParam) {
     history,
     updatedAt: new Date().toISOString(),
   };
+}
+
+async function getTeamFixtures(slug, teamId) {
+  return withCache(`team-fixtures:${teamId}`, 240000, async () => {
+    const ctx = await getTeamContext(slug, teamId);
+    const competitionsRaw = await pMap(ctx.teamSlugs, 4, async (compSlug) => {
+      const compLeague = getLeague(compSlug);
+      const defaultStandings = await getStandings(compSlug, undefined);
+      const compSeason =
+        Number(defaultStandings.season) || Number(compLeague.season) || currentYear();
+      const { schedule, upcoming, nextMatch } = await fetchTeamCompetitionSchedule(
+        compSlug,
+        compSeason,
+        teamId,
+        true,
+      );
+      return {
+        league: compLeague,
+        season: compSeason,
+        seasonLabel:
+          (defaultStandings.displayName || compLeague.seasonName || String(compSeason)).trim(),
+        schedule,
+        upcoming,
+        nextMatch,
+      };
+    });
+    return {
+      primaryLeagueSlug: ctx.primarySlug,
+      requestedLeagueSlug: slug,
+      competitions: competitionsRaw.filter(
+        (comp) => comp.schedule.length > 0 || comp.league.slug === ctx.primarySlug,
+      ),
+      updatedAt: new Date().toISOString(),
+    };
+  });
+}
+
+async function getTeamHistory(slug, teamId) {
+  return withCache(`team-history:${teamId}`, 1800000, async () => {
+    const ctx = await getTeamContext(slug, teamId);
+    const primaryLeague = getLeague(ctx.primarySlug);
+    const latest = await getStandings(ctx.primarySlug, undefined);
+    const primarySeason =
+      Number(latest.season) || Number(primaryLeague.season) || currentYear();
+    const domestic = ctx.candidateSlugs.filter((candidate) => {
+      const league = LEAGUE_MAP.get(candidate);
+      return Boolean(league && !league.isTournament);
+    });
+    const continental = ctx.candidateSlugs.filter((candidate) =>
+      TEAM_EURO_COMPETITIONS.test(candidate),
+    );
+    const historySlugs = uniqueBy([ctx.primarySlug, ...domestic, ...continental], (item) => item).slice(
+      0,
+      4,
+    );
+    const tasks = [];
+    for (let offset = 1; offset <= 9; offset += 1) {
+      for (const histSlug of historySlugs) tasks.push({ year: primarySeason - offset, histSlug });
+    }
+    const rows = await pMap(tasks, 6, async ({ year, histSlug }) => {
+      const standings = await getStandings(histSlug, year);
+      if (!standings.groups?.length) return null;
+      const histLeague = getLeague(histSlug);
+      for (const group of standings.groups) {
+        const row = group.entries.find((entry) => entry.team.id === String(teamId));
+        if (row) {
+          const display = (standings.displayName || '').replace(/\s+/g, ' ').trim();
+          const rawGroupName = (group.name || '').replace(/\s+/g, ' ').trim();
+          const groupName =
+            rawGroupName &&
+            rawGroupName !== display &&
+            rawGroupName !== histLeague.name &&
+            !rawGroupName.includes(histLeague.name) &&
+            !/^\d{4}/.test(rawGroupName)
+              ? rawGroupName
+              : '';
+          return {
+            season: year,
+            seasonLabel: seasonRange(year),
+            competition: histLeague.name,
+            leagueSlug: histLeague.slug,
+            rank: row.rank,
+            played: row.played,
+            wins: row.wins,
+            draws: row.draws,
+            losses: row.losses,
+            goalsFor: row.goalsFor,
+            goalsAgainst: row.goalsAgainst,
+            goalDifference: row.goalDifference,
+            points: row.points,
+            groupName,
+          };
+        }
+      }
+      return null;
+    });
+    const seen = new Set();
+    const history = rows
+      .filter(Boolean)
+      .filter((item) => {
+        const key = `${item.season}:${item.leagueSlug}`;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      })
+      .sort((a, b) => b.season - a.season || a.rank - b.rank)
+      .slice(0, 16);
+    return { league: primaryLeague, history, updatedAt: new Date().toISOString() };
+  });
 }
 
 /* -------------------------------- player data ------------------------------ */
@@ -2008,6 +2116,24 @@ export async function handleApi(req, res, url) {
       const slug = decodeURIComponent(leagueScoreboardMatch[1]);
       if (!SLUG_RE.test(slug)) throw notFound(pathname);
       const data = await getLeagueScoreboard(slug, query.get('date'));
+      return sendJson(res, 200, data);
+    }
+
+    const teamFixturesMatch = path.match(/^team\/([^/]+)\/([^/]+)\/fixtures$/);
+    if (teamFixturesMatch) {
+      const slug = decodeURIComponent(teamFixturesMatch[1]);
+      const teamId = decodeURIComponent(teamFixturesMatch[2]);
+      if (!SLUG_RE.test(slug) || !ID_RE.test(teamId)) throw notFound(pathname);
+      const data = await getTeamFixtures(slug, teamId);
+      return sendJson(res, 200, data);
+    }
+
+    const teamHistoryMatch = path.match(/^team\/([^/]+)\/([^/]+)\/history$/);
+    if (teamHistoryMatch) {
+      const slug = decodeURIComponent(teamHistoryMatch[1]);
+      const teamId = decodeURIComponent(teamHistoryMatch[2]);
+      if (!SLUG_RE.test(slug) || !ID_RE.test(teamId)) throw notFound(pathname);
+      const data = await getTeamHistory(slug, teamId);
       return sendJson(res, 200, data);
     }
 

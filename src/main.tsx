@@ -5,13 +5,16 @@ import '@fontsource-variable/bricolage-grotesque';
 import '@fontsource-variable/instrument-sans';
 import './styles.css';
 import App from './App';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import { FavoritesProvider } from './lib/favorites';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <BrowserRouter>
       <FavoritesProvider>
-        <App />
+        <ErrorBoundary>
+          <App />
+        </ErrorBoundary>
       </FavoritesProvider>
     </BrowserRouter>
   </StrictMode>,
