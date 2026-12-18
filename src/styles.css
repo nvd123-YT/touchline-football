@@ -6236,12 +6236,12 @@ li {
 }
 
 .bracket-column {
-  flex: 0 0 214px;
-  width: 214px;
+  flex: 0 0 184px;
+  width: 184px;
   display: flex;
   flex-direction: column;
   position: relative;
-  padding-right: 26px;
+  padding-right: 18px;
 }
 
 .bracket-column:last-child {
@@ -6299,8 +6299,8 @@ li {
   content: '';
   position: absolute;
   top: 50%;
-  right: -26px;
-  width: 26px;
+  right: -18px;
+  width: 18px;
   height: 1px;
   background: var(--line-strong);
 }
@@ -6439,14 +6439,14 @@ a.bracket-match:hover {
   }
 
   .bracket-column {
-    flex-basis: 186px;
-    width: 186px;
-    padding-right: 20px;
+    flex-basis: 174px;
+    width: 174px;
+    padding-right: 16px;
   }
 
   .bracket-match::after {
-    right: -20px;
-    width: 20px;
+    right: -16px;
+    width: 16px;
   }
 
   .early-round-list {
