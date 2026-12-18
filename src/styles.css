@@ -6245,6 +6245,8 @@ li {
 }
 
 .bracket-column:last-child {
+  flex-basis: 156px;
+  width: 156px;
   padding-right: 0;
 }
 
@@ -6333,6 +6335,11 @@ a.bracket-match:hover {
   color: var(--muted-soft);
   white-space: nowrap;
   overflow: hidden;
+}
+
+.bracket-match-top span {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .bracket-match-status.is-live {

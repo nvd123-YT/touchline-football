@@ -122,12 +122,20 @@ function BracketPlaceholder() {
 function BracketMatch({ match, slug, compact = false }: { match: Match; slug: string; compact?: boolean }) {
   const finished = match.status.state === 'post';
   const live = match.status.state === 'in';
+  const kickoff = new Date(match.date);
+  const shortDate = Number.isNaN(kickoff.getTime())
+    ? match.date.slice(5, 10)
+    : kickoff.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
   return (
-    <Link to={`/match/${slug}/${match.id}`} className={cls('bracket-match', compact && 'is-compact', live && 'is-live')}>
+    <Link
+      to={`/match/${slug}/${match.id}`}
+      className={cls('bracket-match', compact && 'is-compact', live && 'is-live')}
+      title={`${match.home.name} vs ${match.away.name}`}
+    >
       <span className="bracket-match-top">
-        <span>{formatLongDate(isoToDashLocal(match.date) || match.date.slice(0, 10))}</span>
+        <span>{shortDate}</span>
         <span className={cls('bracket-match-status', live && 'is-live')}>
-          {live ? 'Live' : finished ? match.note || 'Full time' : 'Scheduled'}
+          {live ? 'Live' : finished ? match.note || 'FT' : 'Scheduled'}
         </span>
       </span>
       <span className={cls('bracket-team', finished && match.home.winner && 'is-winner')}>
